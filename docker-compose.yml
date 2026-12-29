@@ -1,0 +1,41 @@
+services:
+  postgis:
+    image: postgis/postgis:16-3.4
+    container_name: cq-landuse-postgis
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-landuse}
+      POSTGRES_USER: ${POSTGRES_USER:-landuse}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-landuse123}
+      TZ: Asia/Shanghai
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-landuse} -d ${POSTGRES_DB:-landuse}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  geoserver:
+    image: docker.osgeo.org/geoserver/geoserver:2.25.2
+    container_name: cq-landuse-geoserver
+    environment:
+      INSTALL_EXTENSIONS: "false"
+      SKIP_DEMO_DATA: "true"
+      GEOSERVER_ADMIN_USER: ${GEOSERVER_ADMIN_USER:-admin}
+      GEOSERVER_ADMIN_PASSWORD: ${GEOSERVER_ADMIN_PASSWORD:-geoserver}
+      TZ: Asia/Shanghai
+    ports:
+      - "8080:8080"
+    volumes:
+      - geoserver_data:/opt/geoserver_data
+      - ./data/processed:/opt/geoserver_data/data/raster:ro
+    depends_on:
+      postgis:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  geoserver_data:

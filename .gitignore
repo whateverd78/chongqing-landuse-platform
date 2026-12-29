@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# 环境与密钥
+.env
+*.local
+
+# 数据（原始/处理后的栅格与矢量不入库，仅保留脚本与元数据）
+data/raw/
+data/processed/
+*.tif
+*.tiff
+*.zip
+*.img
+*.shp
+*.geojson
+!db/**/*.geojson
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+
+# T8: 运行生成物/数据预览（保留本地，不入 Git）
+backend/app/static/
+frontend/public/data/
+logs/
+*.joblib
+*.pkl
+*.h5
+
+# T8: 数据、论文、AI 日志在 code 仓库之外
+data/
+thesis/
+ai_usage/

@@ -1,0 +1,73 @@
+# 分析管线全局配置（路径与参数）。脚本通过 common.io 读取本文件。
+# 注意：所有路径指向“真实数据”，数据未到位时脚本必须显式报错并提示缺口，
+#       绝不自动生成或编造数据。
+
+paths:
+  # 原始数据（相对主程序根目录；../ 指向上级「代码」目录）
+  raw_root: "../data/原始数据"
+  dem_dir: "../data/原始数据/DEM_GDEMV3_30m"           # 30 幅 GDEMV3 zip
+  pop_density_dir: "../data/原始数据/geodata_长江经济带100m人口密度_2000-2020"
+  # 已清洗数据（../data/清洗后的数据；由 清洗脚本/clean_all.py 生成，统一 EPSG:4490/1弧秒）
+  cleaned_root: "../data/清洗后的数据"
+  cleaned_dem: "../data/清洗后的数据/DEM/重庆市_DEM_30m.tif"
+  cleaned_landcover_2000: "../data/清洗后的数据/地表覆盖/GlobeLand30_2000_重庆_30m.tif"
+  cleaned_landcover_2010: "../data/清洗后的数据/地表覆盖/GlobeLand30_2010_重庆_30m.tif"
+  cleaned_geo_gpkg: "../data/清洗后的数据/基础地理信息/重庆市基础地理信息_裁剪.gpkg"
+  cleaned_boundary: "../data/清洗后的数据/行政边界/重庆市行政边界.geojson"
+  # 处理后中间产物：大文件放 F 盘应急目录（用户 2026-12-26 授权），避免占满 D 盘；
+  # 样本/小元数据仍在 D 盘 data/processed/samples，方便平台后台使用。
+  processed_root: "F:/毕业设计数据处理/landuse_work/processed"
+  dem_mosaic: "F:/毕业设计数据处理/landuse_work/processed/dem/cq_dem_30m.tif"
+  slope: "F:/毕业设计数据处理/landuse_work/processed/dem/cq_slope.tif"
+  aspect: "F:/毕业设计数据处理/landuse_work/processed/dem/cq_aspect.tif"
+  factors_dir: "F:/毕业设计数据处理/landuse_work/processed/factors"
+  samples: "../data/处理后的数据/samples/samples.geojson"
+  classified_dir: "F:/毕业设计数据处理/landuse_work/processed/classified"  # 六期 30m 分类栅格 {epoch}_landuse.tif
+  result_dir: "F:/毕业设计数据处理/landuse_work/results"
+  boundary: "../data/清洗后的数据/行政边界/重庆市行政边界.geojson"   # 已清洗的市级边界（可视化级；区县边界待申请）
+
+crs:
+  geo: "EPSG:4490"      # CGCS2000 地理
+  area: "EPSG:4527"     # CGCS2000 3°带 GK（面积统计）
+
+raster:
+  resample: 30          # 统一 30m
+  nodata: 255
+
+classification:
+  model: "random_forest"
+  n_estimators: 500
+  max_depth: null
+  random_state: 42
+  sample_per_class_min: 300
+  train_ratio: 0.7
+  # 特征波段/辅助变量（Landsat 波段 + 指数 + 地形 + 夜间灯光）
+  # 2026-12-26 决定：poi_density 无 2000–2020 历史 POI，移出正式分类特征；
+  # OSM 2025 POI 仍保留为平台辅助图层/2025 现状参考，不用于历史时相训练。
+  features: ["blue","green","red","nir","swir1","swir2","ndvi","ndbi","ndwi",
+             "dem","slope","nightlight"]
+
+change_analysis:
+  # 景观格局指数（Fragstats 命名）
+  metrics: ["np","pd","lpi","lsi","shdi","ai","contag"]
+
+geodetector:
+  factors: [1, 2, 3, 4, 5, 6, 7]   # 高程/坡度/距河流/距道路/人口密度/GDP密度/夜间灯光
+  discretize: "quantile"           # 连续因子离散化方法
+  bins: 6
+
+simulation:
+  model: "plus"
+  base_year: 2025
+  target_year: 2030
+  scenarios: ["natural", "farmland", "ecological"]
+  # PLUS/CA 参数（在真实数据上标定）
+  neighborhood: 3
+  random_seed: 42
+  iterations: 50
+  # 非正式版内存/时间约束：LEAS 训练从 2020→2025 变化像元中分层抽样；
+  # 使用较浅树，避免 350 万样本 × 500 棵深树 OOM；结果仍来自真实变化像元。
+  leas_max_train: 250000
+  leas_n_estimators: 120
+  leas_max_depth: 18
+  leas_min_samples_leaf: 10

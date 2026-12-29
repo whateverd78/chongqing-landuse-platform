@@ -1,0 +1,13 @@
+# 分析管线依赖
+numpy>=1.24
+pandas>=2.0
+rasterio>=1.3
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.6
+scikit-learn>=1.3
+scipy>=1.10
+pyyaml>=6.0
+matplotlib>=3.7
+# 可选：景观指数（若装不上，landscape_metrics.py 有 numpy 自实现回退）
+pylandstats>=2.4

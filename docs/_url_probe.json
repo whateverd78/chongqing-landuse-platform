@@ -1,0 +1,142 @@
+[
+  {
+    "name": "ASTER GDEM V3 LPDAAC",
+    "url": "https://lpdaac.usgs.gov/products/astgtmv003/",
+    "status": 503
+  },
+  {
+    "name": "Earthdata Search ASTGTM",
+    "url": "https://search.earthdata.nasa.gov/search?q=ASTGTM",
+    "status": 200
+  },
+  {
+    "name": "Copernicus Data Space",
+    "url": "https://dataspace.copernicus.eu/",
+    "status": 200
+  },
+  {
+    "name": "EOG DMSP",
+    "url": "https://eogdata.mines.edu/products/dmsp/",
+    "status": "ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  {
+    "name": "EOG VNL",
+    "url": "https://eogdata.mines.edu/products/vnl/",
+    "status": "ERR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl"
+  },
+  {
+    "name": "GlobeLand30",
+    "url": "http://www.globallandcover.com/",
+    "status": "ERR URLError: <urlopen error timed out>"
+  },
+  {
+    "name": "RESDC CNLUCC DOI",
+    "url": "https://www.resdc.cn/DOI/DOI.aspx?DOIID=201",
+    "status": 200
+  },
+  {
+    "name": "RESDC GDP DOI",
+    "url": "https://www.resdc.cn/DOI/DOI.aspx?DOIid=33",
+    "status": 200
+  },
+  {
+    "name": "RESDC 2025 LUCC",
+    "url": "https://www.resdc.cn/data.aspx?DATAID=360",
+    "status": 200
+  },
+  {
+    "name": "TPDC CNLUCC",
+    "url": "https://data.tpdc.ac.cn/en/data/a75843b4-6591-4a69-a5e4-6f94099ddc2d",
+    "status": 200
+  },
+  {
+    "name": "AtomGit 镜像",
+    "url": "https://atomgit.com/open-source-toolkit/0b97a",
+    "status": 200
+  },
+  {
+    "name": "ScienceDB SSP DOI",
+    "url": "https://doi.org/10.57760/sciencedb.01683",
+    "status": 200
+  },
+  {
+    "name": "ScienceDB 数据页",
+    "url": "https://www.scidb.cn/detail?dataSetId=01683",
+    "status": 200
+  },
+  {
+    "name": "geodata 人口密度",
+    "url": "https://www.geodata.cn/main/face_science_detail?guid=179778756881034",
+    "status": 200
+  },
+  {
+    "name": "geodata GDP 1995-2019",
+    "url": "https://www.geodata.cn/main/face_science_detail?guid=41806642099779",
+    "status": 200
+  },
+  {
+    "name": "geodata GDP 2019/2020",
+    "url": "https://www.geodata.cn/main/face_science_detail?guid=214990761183018",
+    "status": 200
+  },
+  {
+    "name": "geodata 首页",
+    "url": "https://www.geodata.cn",
+    "status": 200
+  },
+  {
+    "name": "Geofabrik 重庆",
+    "url": "https://download.geofabrik.de/asia/china/chongqing/",
+    "status": "ERR URLError: <urlopen error timed out>"
+  },
+  {
+    "name": "Zenodo CLCD DOI",
+    "url": "https://doi.org/10.5281/zenodo.18180184",
+    "status": "ERR URLError: <urlopen error [Errno 11004] getaddrinfo failed>"
+  },
+  {
+    "name": "Zenodo CLCD 记录页",
+    "url": "https://zenodo.org/records/18180184",
+    "status": "ERR URLError: <urlopen error [Errno 11004] getaddrinfo failed>"
+  },
+  {
+    "name": "DataV 重庆边界",
+    "url": "https://geo.datav.aliyun.com/areas_v3/bound/500000_full.json",
+    "status": 200
+  },
+  {
+    "name": "天地图 云资源中心",
+    "url": "https://cloudcenter.tianditu.gov.cn/dataSource",
+    "status": 200
+  },
+  {
+    "name": "天地图 LBS",
+    "url": "https://lbs.tianditu.gov.cn/",
+    "status": 200
+  },
+  {
+    "name": "天地图 目录服务",
+    "url": "https://mulu.tianditu.gov.cn/",
+    "status": 200
+  },
+  {
+    "name": "全国地理信息资源目录服务系统",
+    "url": "https://www.webmap.cn/main.do?method=index3",
+    "status": 200
+  },
+  {
+    "name": "Planetary Computer Landsat",
+    "url": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2",
+    "status": 200
+  },
+  {
+    "name": "USGS EarthExplorer",
+    "url": "https://earthexplorer.usgs.gov/",
+    "status": 200
+  },
+  {
+    "name": "Geofabrik 亚洲首页",
+    "url": "https://download.geofabrik.de/asia/",
+    "status": "ERR URLError: <urlopen error timed out>"
+  }
+]

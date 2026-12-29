@@ -1,0 +1,457 @@
+{
+  "Landsat": [
+    {
+      "file": "Landsat_2000_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 6,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99940334,
+      "total": 257274822
+    },
+    {
+      "file": "Landsat_2005_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 6,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99869364,
+      "total": 257274822
+    },
+    {
+      "file": "Landsat_2010_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 6,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99850027,
+      "total": 257274822
+    },
+    {
+      "file": "Landsat_2015_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 6,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99855797,
+      "total": 257274822
+    },
+    {
+      "file": "Landsat_2020_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 6,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99905347,
+      "total": 257274822
+    },
+    {
+      "file": "Landsat_2025_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 6,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99899064,
+      "total": 257274822
+    }
+  ],
+  "CLCD": [
+    {
+      "file": "CLCD_2000_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99283250,
+      "total": 257274822
+    },
+    {
+      "file": "CLCD_2005_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99283250,
+      "total": 257274822
+    },
+    {
+      "file": "CLCD_2010_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99283250,
+      "total": 257274822
+    },
+    {
+      "file": "CLCD_2015_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99283250,
+      "total": 257274822
+    },
+    {
+      "file": "CLCD_2020_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99283250,
+      "total": 257274822
+    },
+    {
+      "file": "CLCD_2025_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99283250,
+      "total": 257274822
+    }
+  ],
+  "GlobeLand30": [
+    {
+      "file": "GlobeLand30_2000_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99944992,
+      "total": 257274822
+    },
+    {
+      "file": "GlobeLand30_2010_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99944992,
+      "total": 257274822
+    },
+    {
+      "file": "GlobeLand30_2020_重庆_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "uint8",
+      "crs": "EPSG:4490",
+      "valid": 99944992,
+      "total": 257274822
+    }
+  ],
+  "DEM": [
+    {
+      "file": "重庆市_DEM_30m.tif",
+      "w": 17653,
+      "h": 14574,
+      "bands": 1,
+      "dtype": "int16",
+      "crs": "EPSG:4490",
+      "valid": 99944992,
+      "total": 257274822
+    }
+  ],
+  "Population": [
+    {
+      "file": "人口密度_2000_重庆_100m.tif",
+      "w": 5885,
+      "h": 4859,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 10975895,
+      "total": 28595215
+    },
+    {
+      "file": "人口密度_2005_重庆_100m.tif",
+      "w": 5885,
+      "h": 4859,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 10975895,
+      "total": 28595215
+    },
+    {
+      "file": "人口密度_2010_重庆_100m.tif",
+      "w": 5885,
+      "h": 4859,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 10975895,
+      "total": 28595215
+    },
+    {
+      "file": "人口密度_2015_重庆_100m.tif",
+      "w": 5885,
+      "h": 4859,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 10975895,
+      "total": 28595215
+    },
+    {
+      "file": "人口密度_2020_重庆_100m.tif",
+      "w": 5885,
+      "h": 4859,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 10975895,
+      "total": 28595215
+    }
+  ],
+  "GDP": [
+    {
+      "file": "GDP_2000_重庆_1km.tif",
+      "w": 589,
+      "h": 487,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 111015,
+      "total": 286843
+    },
+    {
+      "file": "GDP_2005_重庆_1km.tif",
+      "w": 589,
+      "h": 487,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 111024,
+      "total": 286843
+    },
+    {
+      "file": "GDP_2010_重庆_1km.tif",
+      "w": 589,
+      "h": 487,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 111017,
+      "total": 286843
+    },
+    {
+      "file": "GDP_2015_重庆_1km.tif",
+      "w": 589,
+      "h": 487,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 111032,
+      "total": 286843
+    },
+    {
+      "file": "GDP_2020_重庆_1km.tif",
+      "w": 589,
+      "h": 487,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4490",
+      "valid": 111053,
+      "total": 286843
+    }
+  ],
+  "GDP_2025_SSP2": [
+    {
+      "file": "GDP_2025_SSP2_China_1km_2020price.tif",
+      "w": 7391,
+      "h": 4534,
+      "bands": 1,
+      "dtype": "float32",
+      "crs": "EPSG:4326",
+      "valid": 10922443,
+      "total": 33510794
+    }
+  ],
+  "OSM": [
+    {
+      "file": "OSM_重庆_POI.gpkg",
+      "features": 7757,
+      "layers": 1,
+      "detail": [
+        [
+          "gis_osm_pois_free",
+          7757
+        ]
+      ]
+    },
+    {
+      "file": "OSM_重庆_地名.gpkg",
+      "features": 3670,
+      "layers": 1,
+      "detail": [
+        [
+          "gis_osm_places_free",
+          3670
+        ]
+      ]
+    },
+    {
+      "file": "OSM_重庆_水系.gpkg",
+      "features": 4107,
+      "layers": 1,
+      "detail": [
+        [
+          "gis_osm_waterways_free",
+          4107
+        ]
+      ]
+    },
+    {
+      "file": "OSM_重庆_道路.gpkg",
+      "features": 157191,
+      "layers": 1,
+      "detail": [
+        [
+          "gis_osm_roads_free",
+          157191
+        ]
+      ]
+    }
+  ],
+  "GDB": [
+    {
+      "file": "重庆市基础地理信息_裁剪.gpkg",
+      "features": 17768,
+      "layers": 23,
+      "detail": [
+        [
+          "AANP",
+          3497
+        ],
+        [
+          "HYDA",
+          48
+        ],
+        [
+          "LFCP",
+          1188
+        ],
+        [
+          "LRRL",
+          122
+        ],
+        [
+          "AGNP",
+          1182
+        ],
+        [
+          "BOUA",
+          97
+        ],
+        [
+          "BOUL",
+          181
+        ],
+        [
+          "BRGA",
+          126
+        ],
+        [
+          "BRGL",
+          336
+        ],
+        [
+          "BRGP",
+          116
+        ],
+        [
+          "CPTL",
+          14
+        ],
+        [
+          "HFCL",
+          18
+        ],
+        [
+          "HFCP",
+          24
+        ],
+        [
+          "HYDL",
+          1918
+        ],
+        [
+          "HYDP",
+          52
+        ],
+        [
+          "LFCL",
+          226
+        ],
+        [
+          "LRDL",
+          5984
+        ],
+        [
+          "RESA",
+          47
+        ],
+        [
+          "RESP",
+          1181
+        ],
+        [
+          "RFCP",
+          20
+        ],
+        [
+          "TERL",
+          969
+        ],
+        [
+          "TERP",
+          89
+        ],
+        [
+          "VEGA",
+          333
+        ]
+      ]
+    }
+  ],
+  "Boundary": [
+    {
+      "file": "重庆市_38区县.gpkg",
+      "features": 38,
+      "layers": 1,
+      "detail": [
+        [
+          "重庆市_38区县",
+          38
+        ]
+      ]
+    },
+    {
+      "file": "重庆市行政边界.gpkg",
+      "features": 1,
+      "layers": 1,
+      "detail": [
+        [
+          "重庆市行政边界",
+          1
+        ]
+      ]
+    }
+  ]
+}
