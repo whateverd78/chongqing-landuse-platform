@@ -46,10 +46,11 @@ const route = useRoute()
 
 const navs = [
   { no: '01', path: '/map', label: '一张图浏览' },
-  { no: '02', path: '/change', label: '变化监测与特征分析' },
-  { no: '03', path: '/stats', label: '专题统计与图表' },
-  { no: '04', path: '/simulation', label: '多情景模拟可视化' },
-  { no: '05', path: '/admin', label: '后台数据管理' }
+  { no: '02', path: '/district', label: '区县专题地图' },
+  { no: '03', path: '/change', label: '变化监测与特征分析' },
+  { no: '04', path: '/stats', label: '专题统计与图表' },
+  { no: '05', path: '/simulation', label: '多情景模拟可视化' },
+  { no: '06', path: '/admin', label: '后台数据管理' }
 ]
 
 const currentTitle = computed(() => route.meta?.title || '一张图浏览')

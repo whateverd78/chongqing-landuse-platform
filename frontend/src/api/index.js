@@ -72,6 +72,7 @@ export const api = {
   getGeodataLayers: () => http.get('/geodata/layers'),
 
   // ---- 多情景模拟 ----
+  getDistrictProfiles: () => http.get('/district/profiles'),
   getSimulationScenarios: () => http.get('/simulation/scenarios'),
   getSimulationResult: (params) => http.get('/simulation/result', { params }),
   getSimulationLayers: () => http.get('/simulation/layers'),

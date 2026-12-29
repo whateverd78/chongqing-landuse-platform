@@ -31,7 +31,7 @@ def create_app(config_class=Config):
     CORS(app)
 
     # ---- 注册蓝图 ----
-    from app.api import admin, geodata, landuse, meta, overviews, simulation, stats
+    from app.api import admin, district, geodata, landuse, meta, overviews, simulation, stats
 
     app.register_blueprint(meta.meta_bp)
     app.register_blueprint(landuse.landuse_bp)
@@ -41,6 +41,7 @@ def create_app(config_class=Config):
     app.register_blueprint(admin.admin_bp)
     # 无 GeoServer/无 PostGIS 回退：概览清单 / 参考地类统计 / 边界
     app.register_blueprint(overviews.overviews_bp)
+    app.register_blueprint(district.district_bp)
 
     # 3D 地形元数据/界线/标签更新后避免浏览器复用旧 JSON；页面仍需重新加载才会重建场景。
     @app.after_request

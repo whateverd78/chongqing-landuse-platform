@@ -15,6 +15,12 @@ const routes = [
         meta: { title: '一张图浏览' }
       },
       {
+        path: 'district',
+        name: 'District',
+        component: () => import('../views/DistrictView.vue'),
+        meta: { title: '区县专题地图' }
+      },
+      {
         path: 'change',
         name: 'ChangeMonitor',
         component: () => import('../views/ChangeMonitorView.vue'),

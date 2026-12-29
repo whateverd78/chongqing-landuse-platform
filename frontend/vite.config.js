@@ -9,6 +9,10 @@ export default defineConfig({
   plugins: [vue()],
   server: {
     port: 5173,
+    watch: {
+      // DSH 编辑文件时会在源目录旁生成临时目录；Vite 监听这些临时文件会 EBUSY
+      ignored: ['**/*.tmpdir/**', '**/*.tmpdir', '**/.edge-tmp*/**', '**/*.tmp']
+    },
     proxy: {
       '/api': {
         target: 'http://127.0.0.1:5000',
